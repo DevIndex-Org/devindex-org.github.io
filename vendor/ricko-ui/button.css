@@ -1,0 +1,40 @@
+/* Optional theme tokens: adapt these to your project. */
+:root {
+  color-scheme: light;
+  --rk-background: #fff;
+  --rk-text: #22231f;
+  --rk-muted: #62645c;
+  --rk-border: #dcded5;
+  --rk-surface: #f4f4ef;
+  --rk-accent: #435b15;
+  --rk-on-accent: #fff;
+  --rk-soft: #eaf0d9;
+  --rk-success: #435b15;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --rk-background: #191a20;
+  --rk-text: #f7f5ed;
+  --rk-muted: #a9a9a8;
+  --rk-border: #39393d;
+  --rk-surface: #25262c;
+  --rk-accent: #d8fa69;
+  --rk-on-accent: #14151a;
+  --rk-soft: #2c3220;
+  --rk-success: #d8fa69;
+}
+
+.rk-button-row { display:flex; flex-wrap:wrap; gap:8px; }
+.rk-button {
+  font: 600 14px/1.4 system-ui, sans-serif;
+  padding: 10px 17px;
+  background: var(--rk-accent);
+  color: var(--rk-on-accent);
+  border: 1px solid var(--rk-accent);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.rk-button:hover:not(:disabled) { filter: brightness(.9); }
+.rk-button-outline { background: transparent; color: var(--rk-text); border-color: var(--rk-border); }
+.rk-button:disabled { opacity:.45; cursor:not-allowed; }
+.rk-button:focus-visible { outline:2px solid var(--rk-accent); outline-offset:3px; }
