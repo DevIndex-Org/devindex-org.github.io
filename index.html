@@ -18,7 +18,7 @@
     <a class="brand" href="#start"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>DevIndex<span class="brand-ui"> UI</span></span></a>
     <span class="top-separator"></span><a class="top-link" href="#start">Documentation</a><a class="top-link" href="#components">Components</a>
     <div class="top-actions">
-      <button id="search-open" class="search-trigger" type="button" aria-label="Search documentation"><span aria-hidden="true">⌕</span><span>Search documentation</span><kbd>Ctrl K</kbd></button>
+      <button id="search-open" class="search-trigger" type="button" aria-label="Search documentation"><span class="search-icon" aria-hidden="true"></span><span>Search anything...</span><kbd>Ctrl K</kbd></button>
       <a class="top-link" href="https://github.com/DevIndex-Org/devindex-org.github.io">GitHub ↗</a>
       <button class="icon-button" id="theme" type="button" aria-label="Toggle color theme">☀</button>
     </div>
@@ -30,8 +30,8 @@
     <aside id="outline" class="outline" aria-label="On this page"></aside>
   </div>
   <dialog id="search-dialog" class="search-dialog" aria-label="Search documentation">
-    <div class="search-field"><input id="search-input" type="search" placeholder="Search components and guides..." aria-label="Search documentation" autocomplete="off"><button id="search-close" class="key-button" aria-label="Close search">Esc</button></div>
-    <div id="search-results" class="search-results"></div><div class="search-footer">↑ ↓ Navigate · Enter Open · Esc Close</div>
+    <div class="search-field"><span class="search-icon" aria-hidden="true"></span><input id="search-input" type="search" placeholder="Search components, guides, code..." aria-label="Search documentation" aria-controls="search-results" autocomplete="off"><button id="search-clear" class="icon-button" aria-label="Clear search" hidden>×</button><button id="search-close" class="key-button" aria-label="Close search">Esc</button></div>
+    <div class="search-filters" role="group" aria-label="Search filter" id="search-filters"></div><div id="search-results" class="search-results"></div><div class="search-footer"><span><kbd>↑</kbd> <kbd>↓</kbd> Navigate</span><span><kbd>↵</kbd> Open</span><span><kbd>Esc</kbd> Close</span><span id="search-count" role="status"></span></div>
   </dialog>
   <div id="announcement" role="status" aria-live="polite" class="docs-toast" hidden></div>
 </body></html>
