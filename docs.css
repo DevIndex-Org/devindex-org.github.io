@@ -1,0 +1,13 @@
+/* DevIndex branding applied on Ricko UI's original documentation and button styles. */
+:root{--bg:#faf9fc;--surface:#fff;--subtle:#eeebf7;--text:#221e30;--muted:#665f75;--border:#dfdbe9;--accent:#5138b5;--accent-bg:#eee9ff;--code:#f1eef7;--brand-violet:#5138b5;--brand-button:#5138b5;--brand-button-ink:#fff;--rk-background:var(--bg);--rk-text:var(--text);--rk-border:var(--border);--rk-accent:#5138b5;--rk-on-accent:#fff;--rk-surface:var(--surface);--rk-muted:var(--muted)}
+:root[data-theme=dark]{--bg:#0e0e14;--surface:#17161f;--subtle:#242230;--text:#f4f2fb;--muted:#aaa6ba;--border:#302d40;--accent:#a994ff;--accent-bg:#28203f;--code:#14131d;--brand-violet:#a994ff;--brand-button:#8064e9;--brand-button-ink:#161226;--rk-background:var(--bg);--rk-text:var(--text);--rk-border:var(--border);--rk-accent:#a994ff;--rk-on-accent:#161226;--rk-surface:var(--surface);--rk-muted:var(--muted)}
+:root, :root[data-theme=dark]{--rk-soft:var(--accent-bg);--rk-success:var(--accent)}
+.brand-mark{padding:0;display:grid;place-items:center;transform:none;width:33px;height:33px;border-radius:7px;background:#5138b5;color:white;font:700 13px ui-monospace,monospace}
+.brand{font-size:23px;letter-spacing:-.06em}.brand-ui{font-weight:700}
+.topbar{backdrop-filter:none}.icon-button{font-size:20px}.search-trigger>span:first-child{font-size:21px;line-height:1}
+.rk-button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}.rk-button-outline{color:var(--text)}
+.hero-actions{margin-bottom:24px}.hero-accent{color:var(--accent)}.version{color:var(--accent);font-size:12px;font-weight:650;margin-bottom:12px;display:inline-flex;gap:8px;align-items:center}
+.hero-demo{border-color:var(--border)}.demo-canvas{grid-template-columns:1fr 1fr}.link-card,.preview-panel,.code-block,.hero-demo,.mini-card{border-radius:8px}.link-card h3{display:flex;justify-content:space-between;gap:8px}.link-card p{line-height:1.55}
+.doc-intro{padding:8px 0 0}.section-copy a,.footer a{color:var(--accent)}.preview-frame{min-height:180px}.docs-toast{position:fixed;bottom:20px;right:20px;max-width:calc(100vw - 40px);padding:12px 18px;background:var(--surface);border:1px solid var(--border);border-radius:8px;box-shadow:var(--shadow);z-index:50}
+.accent-picker{display:flex;align-items:center;gap:12px;margin:16px 0}.accent-picker input{width:44px;height:30px;background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:2px}.accent-picker button{font-size:12px}.page-section{margin-top:30px}.footer{border-top:1px solid var(--border);padding-top:18px}
+@media(max-width:480px){.brand{font-size:20px}.brand-mark{width:28px;height:28px}.demo-canvas{grid-template-columns:1fr}.search-trigger{padding:6px}.hero-actions{gap:7px}.rk-button{padding:9px 12px}}
